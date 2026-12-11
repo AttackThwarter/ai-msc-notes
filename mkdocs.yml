@@ -1,8 +1,8 @@
 site_name: جزوات ارشد هوش مصنوعی
 site_description: درسنامه‌های از صفر و بانک سوالات تشریحی ارشد علوم کامپیوتر
-site_url: https://USERNAME.github.io/ai-msc-notes/
-repo_url: https://github.com/USERNAME/ai-msc-notes
-repo_name: USERNAME/ai-msc-notes
+site_url: https://AttackThwarter.github.io/ai-msc-notes/
+repo_url: https://github.com/AttackThwarter/ai-msc-notes
+repo_name: AttackThwarter/ai-msc-notes
 edit_uri: edit/main/docs/
 
 theme:

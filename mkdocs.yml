@@ -1,0 +1,74 @@
+site_name: جزوات ارشد هوش مصنوعی
+site_description: درسنامه‌های از صفر و بانک سوالات تشریحی ارشد علوم کامپیوتر
+site_url: https://USERNAME.github.io/ai-msc-notes/
+repo_url: https://github.com/USERNAME/ai-msc-notes
+repo_name: USERNAME/ai-msc-notes
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: fa
+  direction: rtl
+  font:
+    text: Vazirmatn
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: تغییر به حالت شب
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: تغییر به حالت روز
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - صفحه اصلی: index.md
+  - یادگیری آماری:
+      - 01-statistical-learning/index.md
+      - جلسه ۱ — پارت ۱ (مبانی): 01-statistical-learning/session-01-part-1.md
+      - جلسه ۱ — سوالات تشریحی: 01-statistical-learning/session-01-questions.md
+      - جلسه ۲ — پارت ۱ (Overfitting و SSE): 01-statistical-learning/session-02-part-1.md
+      - جلسه ۲ — پارت ۲ (احتمال، انتگرال و گاوسی): 01-statistical-learning/session-02-part-2.md
+      - جلسه ۲ — سوالات تشریحی: 01-statistical-learning/session-02-questions.md
+      - جلسه ۳ — پارت ۱ (CLT و کوواریانس): 01-statistical-learning/session-03-part-1.md
+      - جلسه ۳ — پارت ۲ (فاصله‌ها و جبر خطی): 01-statistical-learning/session-03-part-2.md
+      - جلسه ۳ — سوالات تشریحی: 01-statistical-learning/session-03-questions.md
+  - سیستم‌های فازی:
+      - 02-fuzzy-systems/index.md
+  - ربات‌های متحرک:
+      - 03-mobile-robots/index.md
+  - پردازش تصویر:
+      - 04-image-processing/index.md

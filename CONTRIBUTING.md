@@ -54,7 +54,7 @@
 1. روی دکمه **Fork** در بالای صفحه ریپازیتوری کلیک کنید تا کپی اختصاصی شما ساخته شود.
 2. ریپازیتوری Fork شده را کلون کنید:
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/ai-msc-notes.git](https://github.com/YOUR-USERNAME/ai-msc-notes.git)
+   git clone [https://github.com/YOUR-AttackThwarter/ai-msc-notes.git](https://github.com/YOUR-AttackThwarter/ai-msc-notes.git)
    cd ai-msc-notes
    ```
 3. یک شاخه جدید با نام گویا بسازید (هرگز مستقیم روی `main` کار نکنید):

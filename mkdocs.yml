@@ -67,8 +67,9 @@ nav:
       - جلسه ۳ — پارت ۱ (CLT و کوواریانس): 01-statistical-learning/session-03-part-1.md
       - جلسه ۳ — پارت ۲ (فاصله‌ها و جبر خطی): 01-statistical-learning/session-03-part-2.md
       - جلسه ۳ — سوالات تشریحی: 01-statistical-learning/session-03-questions.md
-#  - سیستم‌های فازی:
-#      - 02-fuzzy-systems/index.md
+  - سیستم‌های فازی:
+      - 02-fuzzy-systems/index.md
+      - جلسه ۱ (مبانی فازی، آناتومی و عملیات پایه): 02-fuzzy-systems/session-01.md
 #  - ربات‌های متحرک:
 #      - 03-mobile-robots/index.md
 #  - پردازش تصویر:

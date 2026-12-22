@@ -18,6 +18,7 @@
 
     * :material-wave: **[سیستم‌های فازی — صفحه معرفی درس و منابع](02-fuzzy-systems/index.md)**
     * :material-function-variant: **[سیستم‌های فازی — جلسه ۱: مبانی منطق فازی، محاسبات نرم، آناتومی مجموعه فازی و عملیات پایه](02-fuzzy-systems/session-01.md)**
+    * :material-help-box-multiple: **[سیستم‌های فازی — بانک ۲۴ سوال تشریحی جلسه ۱ (همراه با پاسخ‌های خط‌به‌خط بازشونده)](02-fuzzy-systems/session-01-questions.md)**
     * :material-book-open-page-variant: **[یادگیری آماری — صفحه معرفی درس و منابع](01-statistical-learning/index.md)**
     * :material-chart-bell-curve: **[یادگیری آماری — جلسه ۳ (پارت ۱): قضیه حد مرکزی (CLT)، گاوسی دوبعدی، کوواریانس و اصول فاصله](01-statistical-learning/session-03-part-1.md)**
     * :material-matrix: **[یادگیری آماری — جلسه ۳ (پارت ۲): فاصله‌های مینکوفسکی و ماهالانوبیس، جبر خطی، گرام-اشمیت و رتبه](01-statistical-learning/session-03-part-2.md)**

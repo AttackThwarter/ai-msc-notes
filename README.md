@@ -36,6 +36,7 @@
 * [معرفی درس و منابع](./docs/02-fuzzy-systems/index.md)
 * **جلسه ۱ — مبانی منطق فازی، محاسبات نرم، آناتومی مجموعه فازی و عملیات پایه**
   * [درسنامه کامل جلسه ۱](./docs/02-fuzzy-systems/session-01.md)
+  * [بانک ۲۴ سوال تشریحی جلسه ۱](./docs/02-fuzzy-systems/session-01-questions.md)
 
 <!-- 
 ### ۳. ربات‌های متحرک (`03-mobile-robots`)

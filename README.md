@@ -39,6 +39,7 @@
   * [بانک ۲۴ سوال تشریحی جلسه ۱](./docs/02-fuzzy-systems/session-01-questions.md)
 * **جلسه ۲ — توابع عضویت استاندارد، توابع دوبعدی، عملگرهای T-norm/S-norm و اصل تعمیم**
   * [درسنامه کامل جلسه ۲](./docs/02-fuzzy-systems/session-02.md)
+  * [بانک ۲۴ سوال تشریحی جلسه ۲](./docs/02-fuzzy-systems/session-02-questions.md)
 
 <!-- 
 ### ۳. ربات‌های متحرک (`03-mobile-robots`)

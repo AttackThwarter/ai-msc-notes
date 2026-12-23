@@ -22,8 +22,9 @@
   * [درسنامه جلسه ۳ — پارت ۱ (CLT، گاوسی دوبعدی، کوواریانس، همبستگی و اصول فاصله)](./docs/01-statistical-learning/session-03-part-1.md)
   * [درسنامه جلسه ۳ — پارت ۲ (مینکوفسکی، ماهالانوبیس، گرام-اشمیت، دترمینان و رتبه)](./docs/01-statistical-learning/session-03-part-2.md)
   * [بانک ۳۰ سوال تشریحی جلسه ۳](./docs/01-statistical-learning/session-03-questions.md)
-* **جلسه ۴ — ویژگی‌های خوب، نفرین ابعاد، کاهش داده و مبانی کاهش بُعد**
+* **جلسه ۴ — ویژگی‌های خوب، نفرین ابعاد، کاهش داده و انتخاب ویژگی**
   * [درسنامه جلسه ۴ — پارت ۱ (ویژگی‌های خوب، نفرین ابعاد، کاهش داده و مبانی کاهش بُعد)](./docs/01-statistical-learning/session-04-part-1.md)
+  * [درسنامه جلسه ۴ — پارت ۲ (فیلتر، رپر، t-test، پیرسون/اسپیرمن و Relief)](./docs/01-statistical-learning/session-04-part-2.md)
 
 ### ۲. سیستم‌های فازی (`02-fuzzy-systems`)
 * [معرفی درس و منابع](./docs/02-fuzzy-systems/index.md)

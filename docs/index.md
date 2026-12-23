@@ -27,6 +27,7 @@
     * :material-chart-bell-curve: **[یادگیری آماری — جلسه ۳ (پارت ۱): قضیه حد مرکزی (CLT)، گاوسی دوبعدی، کوواریانس و اصول فاصله](01-statistical-learning/session-03-part-1.md)**
     * :material-matrix: **[یادگیری آماری — جلسه ۳ (پارت ۲): فاصله‌های مینکوفسکی و ماهالانوبیس، جبر خطی، گرام-اشمیت و رتبه](01-statistical-learning/session-03-part-2.md)**
     * :material-help-box-multiple: **[یادگیری آماری — بانک ۳۰ سوال تشریحی جلسه ۳ (همراه با پاسخ‌های خط‌به‌خط بازشونده)](01-statistical-learning/session-03-questions.md)**
+    * :material-filter-variant: **[یادگیری آماری — جلسه ۴ (پارت ۱): ویژگی‌های خوب، نفرین ابعاد، کاهش داده و مبانی کاهش بُعد](01-statistical-learning/session-04-part-1.md)**
 
 ---
 

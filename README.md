@@ -15,22 +15,15 @@
 ## ساختار و فهرست درختی دروس
 
 ### ۱. یادگیری آماری و شناسایی الگو (`01-statistical-learning`)
-...
-<!-- 
 * [معرفی درس و منابع](./docs/01-statistical-learning/index.md)
-* **جلسه ۱ — مبانی یادگیری ماشین، فضای ویژگی و خط لوله شناسایی الگو**
-  * [درسنامه جلسه ۱ — پارت ۱](./docs/01-statistical-learning/session-01-part-1.md)
-  * [بانک ۲۵ سوال تشریحی جلسه ۱](./docs/01-statistical-learning/session-01-questions.md)
-* **جلسه ۲ — بیش‌برازش، تابع خطا، تنظیم‌سازی، نظریه احتمال، انتگرال و گاوسی**
-  * [درسنامه جلسه ۲ — پارت ۱ (ماهی‌ها، Overfitting، SSE و Regularization)](./docs/01-statistical-learning/session-02-part-1.md)
-  * [درسنامه جلسه ۲ — پارت ۲ (احتمال، بیز، انتگرال از صفر، PDF/CDF و گاوسی)](./docs/01-statistical-learning/session-02-part-2.md)
-  * [بانک سوالات تشریحی جلسه ۲](./docs/01-statistical-learning/session-02-questions.md)
+* **جلسه ۱ — مبانی یادگیری ماشین، فضای ویژگی و خط لوله شناسایی الگو** *(به‌زودی)*
+* **جلسه ۲ — بیش‌برازش، تابع خطا، تنظیم‌سازی، نظریه احتمال، انتگرال و گاوسی** *(به‌زودی)*
 * **جلسه ۳ — قضیه حد مرکزی، کوواریانس، معیارهای فاصله و جبر خطی**
   * [درسنامه جلسه ۳ — پارت ۱ (CLT، گاوسی دوبعدی، کوواریانس، همبستگی و اصول فاصله)](./docs/01-statistical-learning/session-03-part-1.md)
   * [درسنامه جلسه ۳ — پارت ۲ (مینکوفسکی، ماهالانوبیس، گرام-اشمیت، دترمینان و رتبه)](./docs/01-statistical-learning/session-03-part-2.md)
-  * [بانک ۲۵ سوال تشریحی جلسه ۳](./docs/01-statistical-learning/session-03-questions.md)
-* **جلسه ۴ — تئوری تصمیم‌گیری بیز** *(به زودی)*
--->
+  * [بانک ۳۰ سوال تشریحی جلسه ۳](./docs/01-statistical-learning/session-03-questions.md)
+* **جلسه ۴ — ویژگی‌های خوب، نفرین ابعاد، کاهش داده و مبانی کاهش بُعد**
+  * [درسنامه جلسه ۴ — پارت ۱ (ویژگی‌های خوب، نفرین ابعاد، کاهش داده و مبانی کاهش بُعد)](./docs/01-statistical-learning/session-04-part-1.md)
 
 ### ۲. سیستم‌های فازی (`02-fuzzy-systems`)
 * [معرفی درس و منابع](./docs/02-fuzzy-systems/index.md)

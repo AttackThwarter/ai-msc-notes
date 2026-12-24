@@ -23,6 +23,7 @@
     * :material-help-box-multiple: **[سیستم‌های فازی — بانک ۲۴ سوال تشریحی جلسه ۲ (همراه با پاسخ‌های خط‌به‌خط بازشونده)](02-fuzzy-systems/session-02-questions.md)**
     * :material-relation-many-to-many: **[سیستم‌های فازی — جلسه ۳: روابط فازی، هج‌ها، قواعد IF-THEN و استنتاج فازی (CRI/GMP)](02-fuzzy-systems/session-03.md)**
     * :material-cogs: **[سیستم‌های فازی — جلسه ۴: استدلال چندقاعده‌ای، سیستم استنتاج ممدانی (FIS) و ۵ روش غیرفازی‌سازی](02-fuzzy-systems/session-04.md)**
+    * :material-database-cog: **[سیستم‌های فازی — جلسه ۵: استخراج قانون از داده (روش ونگ-مندل)، مثال‌های کاربردی و راهنمای پروژه اول](02-fuzzy-systems/session-05.md)**
     * :material-book-open-page-variant: **[یادگیری آماری — صفحه معرفی درس و منابع](01-statistical-learning/index.md)**
     * :material-chart-bell-curve: **[یادگیری آماری — جلسه ۳ (پارت ۱): قضیه حد مرکزی (CLT)، گاوسی دوبعدی، کوواریانس و اصول فاصله](01-statistical-learning/session-03-part-1.md)**
     * :material-matrix: **[یادگیری آماری — جلسه ۳ (پارت ۲): فاصله‌های مینکوفسکی و ماهالانوبیس، جبر خطی، گرام-اشمیت و رتبه](01-statistical-learning/session-03-part-2.md)**

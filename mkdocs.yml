@@ -71,6 +71,7 @@ nav:
       - جلسه ۴ — پارت ۲ (انتخاب ویژگی، t-test و Relief): 01-statistical-learning/session-04-part-2.md
       - جلسه ۶ — پارت ۱ (استخراج ویژگی، شبکه عصبی و PCA): 01-statistical-learning/session-06-part-1.md
       - جلسه ۶ — پارت ۲ (کرنل PCA و تحلیل تفکیک خطی LDA/MDA): 01-statistical-learning/session-06-part-2.md
+      - جلسه ۷ — پارت ۱ (یادگیری منیفولد، Isomap، MDS و LLE): 01-statistical-learning/session-07-part-1.md
   - سیستم‌های فازی:
       - 02-fuzzy-systems/index.md
       - جلسه ۱ (مبانی فازی، آناتومی و عملیات پایه): 02-fuzzy-systems/session-01.md

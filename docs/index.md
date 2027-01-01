@@ -31,6 +31,7 @@
     * :material-filter-variant: **[یادگیری آماری — جلسه ۴ (پارت ۱): ویژگی‌های خوب، نفرین ابعاد، کاهش داده و مبانی کاهش بُعد](01-statistical-learning/session-04-part-1.md)**
     * :material-tune-variant: **[یادگیری آماری — جلسه ۴ (پارت ۲): روش‌های انتخاب ویژگی (فیلتر، رپر، t-test، اسپیرمن و Relief)](01-statistical-learning/session-04-part-2.md)**
     * :material-axis-arrow: **[یادگیری آماری — جلسه ۶ (پارت ۱): استخراج ویژگی، مبانی شبکه عصبی (MLP)، مقادیر ویژه و تحلیل مؤلفه‌های اصلی (PCA)](01-statistical-learning/session-06-part-1.md)**
+    * :material-vector-line: **[یادگیری آماری — جلسه ۶ (پارت ۲): جمع‌بندی و محدودیت‌های PCA، کرنل PCA و تحلیل تفکیک خطی (LDA/MDA)](01-statistical-learning/session-06-part-2.md)**
 
 ---
 

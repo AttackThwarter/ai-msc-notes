@@ -34,6 +34,7 @@
     * :material-vector-line: **[یادگیری آماری — جلسه ۶ (پارت ۲): جمع‌بندی و محدودیت‌های PCA، کرنل PCA و تحلیل تفکیک خطی (LDA/MDA)](01-statistical-learning/session-06-part-2.md)**
     * :material-graph-outline: **[یادگیری آماری — جلسه ۷ (پارت ۱): استخراج ویژگی غیرخطی، یادگیری منیفولد، Isomap، MDS و LLE](01-statistical-learning/session-07-part-1.md)**
     * :material-chart-box-outline: **[یادگیری آماری — جلسه ۷ (پارت ۲): ارزیابی دسته‌بندها، ماتریس درهم‌ریختگی، اعتبارسنجی متقابل و بایاس-واریانس](01-statistical-learning/session-07-part-2.md)**
+    * :material-file-document-check-outline: **[یادگیری آماری — چیت‌شیت امتحانی جلسات ۱ تا ۷ (خلاصه فشرده دوطرفه ویژه برگه A3)](01-statistical-learning/cheatsheet-s01-s07.md)**
 
 ---
 

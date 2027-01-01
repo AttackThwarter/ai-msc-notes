@@ -29,8 +29,9 @@
 * **جلسه ۶ — استخراج ویژگی (Feature Extraction)، مبانی شبکه عصبی، PCA، کرنل PCA و LDA/MDA**
   * [درسنامه جلسه ۶ — پارت ۱ (استخراج ویژگی، پرسپترون/MLP، مقادیر ویژه و PCA)](./docs/01-statistical-learning/session-06-part-1.md)
   * [درسنامه جلسه ۶ — پارت ۲ (تبدیل فضای PCA، کرنل PCA و تحلیل تفکیک خطی LDA/MDA)](./docs/01-statistical-learning/session-06-part-2.md)
-* **جلسه ۷ — استخراج ویژگی غیرخطی، یادگیری منیفولد، Isomap، MDS و LLE**
+* **جلسه ۷ — یادگیری منیفولد (Isomap، MDS، LLE)، ارزیابی دسته‌بندها، اعتبارسنجی متقابل و بایاس-واریانس**
   * [درسنامه جلسه ۷ — پارت ۱ (یادگیری منیفولد، گراف همسایگی، Isomap، MDS و LLE)](./docs/01-statistical-learning/session-07-part-1.md)
+  * [درسنامه جلسه ۷ — پارت ۲ (ماتریس درهم‌ریختگی، Train/Val/Test، اعتبارسنجی متقابل و بایاس-واریانس)](./docs/01-statistical-learning/session-07-part-2.md)
 
 ### ۲. سیستم‌های فازی (`02-fuzzy-systems`)
 * [معرفی درس و منابع](./docs/02-fuzzy-systems/index.md)

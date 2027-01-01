@@ -26,8 +26,9 @@
   * [درسنامه جلسه ۴ — پارت ۱ (ویژگی‌های خوب، نفرین ابعاد، کاهش داده و مبانی کاهش بُعد)](./docs/01-statistical-learning/session-04-part-1.md)
   * [درسنامه جلسه ۴ — پارت ۲ (فیلتر، رپر، t-test، پیرسون/اسپیرمن و Relief)](./docs/01-statistical-learning/session-04-part-2.md)
 * **جلسه ۵** *(تعطیل — کلاس برگزار نشد)*
-* **جلسه ۶ — استخراج ویژگی (Feature Extraction)، مبانی شبکه عصبی و تحلیل مؤلفه‌های اصلی (PCA)**
+* **جلسه ۶ — استخراج ویژگی (Feature Extraction)، مبانی شبکه عصبی، PCA، کرنل PCA و LDA/MDA**
   * [درسنامه جلسه ۶ — پارت ۱ (استخراج ویژگی، پرسپترون/MLP، مقادیر ویژه و PCA)](./docs/01-statistical-learning/session-06-part-1.md)
+  * [درسنامه جلسه ۶ — پارت ۲ (تبدیل فضای PCA، کرنل PCA و تحلیل تفکیک خطی LDA/MDA)](./docs/01-statistical-learning/session-06-part-2.md)
 
 ### ۲. سیستم‌های فازی (`02-fuzzy-systems`)
 * [معرفی درس و منابع](./docs/02-fuzzy-systems/index.md)

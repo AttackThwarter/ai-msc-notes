@@ -26,6 +26,7 @@
     * :material-database-cog: **[سیستم‌های فازی — جلسه ۵: استخراج قانون از داده (روش ونگ-مندل)، مثال‌های کاربردی و راهنمای پروژه اول](02-fuzzy-systems/session-05.md)**
     * :material-brain: **[سیستم‌های فازی — جلسه ۶ (پارت ۱): نقد ونگ-مندل، پیش‌نیاز شبکه‌های عصبی (MLP)، سوگنو مرتبه یک و معماری ۵ لایه ANFIS](02-fuzzy-systems/session-06-part-1.md)**
     * :material-chart-timeline-variant: **[سیستم‌های فازی — جلسه ۶ (پارت ۲): تسوکاموتو و ممدانی در ANFIS، یادگیری دوگذره (Forward/Backward)، گرادیان کاهشی و قاعده زنجیره‌ای](02-fuzzy-systems/session-06-part-2.md)**
+    * :material-chart-areaspline: **[سیستم‌های فازی — جلسه ۷ (پارت ۱): مثال‌های عملی ANFIS (`sinc` و مکی-گلاس)، شمارش پارامترها، بیش‌برازش (Overfitting) و سوگنو مرتبه صفر/یک](02-fuzzy-systems/session-07-part-1.md)**
     * :material-book-open-page-variant: **[یادگیری آماری — صفحه معرفی درس و منابع](01-statistical-learning/index.md)**
     * :material-chart-bell-curve: **[یادگیری آماری — جلسه ۳ (پارت ۱): قضیه حد مرکزی (CLT)، گاوسی دوبعدی، کوواریانس و اصول فاصله](01-statistical-learning/session-03-part-1.md)**
     * :material-matrix: **[یادگیری آماری — جلسه ۳ (پارت ۲): فاصله‌های مینکوفسکی و ماهالانوبیس، جبر خطی، گرام-اشمیت و رتبه](01-statistical-learning/session-03-part-2.md)**
